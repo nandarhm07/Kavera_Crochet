@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kavera Crochet - kerajinan crochet handmade.">
+    <title>Produk | Kavera Crochet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="announcement">
+        <b>RAJUTAN HANDMADE - TEMUKAN PRODUK FAVORITMU DI KAVERA CROCHET</b>
+    </div>
+
+    <header class="header">
+        <a class="logo" href="beranda.html">
+            <span class="logo-mark">K</span>
+            <span>
+                <strong>kavera crochet</strong>
+                <small>Keindahan dalam Setiap Helai Benang</small>
+            </span>
+        </a>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+
+        <nav class="nav" id="mainNav">
+            <a href="beranda.html" data-page="beranda.html">Beranda</a>
+            <a href="cerita.html" data-page="cerita.html">Cerita Kami</a>
+            <a href="produk.html" data-page="produk.html">Produk</a>
+            <a href="custom.html" data-page="custom.html">Custom Order</a>
+            <a href="kontak.html" data-page="kontak.html">Kontak</a>
+        </nav>
+
+        <div class="header-actions">
+            <a class="bag-link" href="produk.html#shoppingBag">
+                <b>Shopping Bag</b>
+                <span class="bag-count" id="bagCount">0</span>
+            </a>
+        </div>
+
+    </header>
+
+    <main>
+        <section class="page-intro">
+            <p class="eyebrow">THE COLLECTION</p>
+            <h1>Temukan karya favoritmu</h1>
+            <p>Jelajahi pilihan produk crochet handmade Kavera Crochet. Setiap produk memiliki detail dan cerita tersendiri.</p>
+        </section>
+
+        <section class="section">
+            <div class="product-tools">
+                <div>
+                    <p class="eyebrow" style="margin:0">SHOP BY CATEGORY</p>
+                </div>
+
+                <div class="filters">
+                    <button class="filter active" data-filter="semua"><b>Semua</b></button>
+                    <button class="filter" data-filter="aksesoris"><b>Aksesoris</b></button>
+                    <button class="filter" data-filter="tas"><b>Tas</b></button>
+                    <button class="filter" data-filter="fashion"><b>Fashion</b></button>
+                    <button class="filter" data-filter="boneka"><b>Boneka</b></button>
+                </div>
+            </div>
+
+            <div class="product-grid" id="productGrid"></div>
+
+            <p class="muted" style="margin-top:25px">
+                Harga dan ketersediaan dapat berubah. Silakan konfirmasi kepada Kavera Crochet sebelum melakukan pembayaran.
+            </p>
+        </section>
+
+        <div class="cta-band">
+            <div>
+                <h2>Ingin pesanan custom?</h2>
+                <p>Sampaikan model, warna, dan ukuran yang diinginkan melalui WhatsApp Kavera Crochet.</p>
+            </div>
+            <a class="btn" id="customLink" href="#" target="_blank" rel="noopener">PESAN CUSTOM VIA WHATSAPP ↗</a>
+        </div>
+
+        <section class="cart-panel section" id="shoppingBag">
+            <div class="section-head">
+                <p class="eyebrow">YOUR SELECTION</p>
+                <h2>Shopping Bag</h2>
+                <p>Produk yang kamu pilih akan muncul di sini.</p>
+            </div>
+
+            <div id="cartList"></div>
+
+            <div class="cart-summary">
+                <strong>
+                    Subtotal: <span id="cartTotal">Rp0</span>
+                </strong>
+                <button class="btn" id="checkoutBtn">
+                    LANJUTKAN PESAN VIA WHATSAPP ↗
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a class="logo" href="beranda.html">
+            <span class="logo-mark">K</span>
+            <span>
+                <strong>kavera crochet</strong>
+                <small>Keindahan dalam Setiap Helai Benang</small>
+            </span>
+        </a>
+
+        <p>Merajut cerita, menghadirkan kehangatan. © <span id="year"></span> Kavera Crochet.</p>
+
+        <a href="beranda.html">Kembali ke beranda ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

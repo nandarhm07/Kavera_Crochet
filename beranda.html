@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kavera Crochet - kerajinan crochet handmade.">
+
+    <title>Beranda | Kavera Crochet</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page-beranda">
+
+    <div class="announcement">
+        <b>RAJUTAN HANDMADE - TEMUKAN PRODUK FAVORITMU DI KAVERA CROCHET</b>
+    </div>
+
+    <header class="header">
+        <a class="logo" href="beranda.html">
+            <span class="logo-mark">K</span>
+            <span>
+                <strong>kavera crochet</strong>
+                <small>Keindahan dalam Setiap Helai Benang</small>
+            </span>
+        </a>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+
+        <nav class="nav" id="mainNav">
+            <a href="beranda.html" data-page="beranda.html">Beranda</a>
+            <a href="cerita.html" data-page="cerita.html">Cerita Kami</a>
+            <a href="produk.html" data-page="produk.html">Produk</a>
+            <a href="custom.html" data-page="custom.html">Custom Order</a>
+            <a href="kontak.html" data-page="kontak.html">Kontak</a>
+        </nav>
+
+        <div class="header-actions">
+            <a class="bag-link" href="produk.html#shoppingBag">
+                <b>Shopping Bag</b>
+                <span class="bag-count" id="bagCount">0</span>
+            </a>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- BANNER BERJALAN KE SAMPING -->
+        <section class="slider" id="slider">
+            <div class="slides" id="slides">
+
+                <div class="slide slide-satu">
+                    <div class="slide-text">
+                        <p class="eyebrow">learn - create - inspire</p>
+                        <h2>Mari Belajar Merajut Bersama</h2>
+                        <p>Kenali seni merajut dan ciptakan karya pertamamu bersama Kavera.</p>
+                        <a class="btn" href="cerita.html#kelas">LIHAT KELAS ↗</a>
+                    </div>
+                    <div class="slide-photo">
+                        <img src="images/foto kelas gratis kavera.jpeg" alt="Kelas merajut gratis Kavera">
+                    </div>
+                </div>
+
+                <div class="slide slide-dua">
+                    <div class="slide-text">
+                        <p class="eyebrow">made with love</p>
+                        <h2>Produk Unggulan Kavera</h2>
+                        <p>Rajutan handmade yang dibuat teliti, hangat, dan penuh karakter.</p>
+                        <a class="btn" href="produk.html">LIHAT PRODUK ↗</a>
+                    </div>
+                    <div class="slide-photo">
+                        <img src="images/foto unggulan produk kavera.jpeg" alt="Produk unggulan Kavera">
+                    </div>
+                </div>
+
+                <div class="slide slide-tiga">
+                    <div class="slide-text">
+                        <p class="eyebrow">made to be yours</p>
+                        <h2>Wujudkan Ide Rajutanmu</h2>
+                        <p>Pilih warna, bentuk, dan ukuran sesuai keinginanmu lewat custom order.</p>
+                        <a class="btn" href="custom.html">CUSTOM ORDER ↗</a>
+                    </div>
+                    <div class="slide-photo">
+                        <img src="images/custom-hero.png" alt="Contoh custom rajut">
+                    </div>
+                </div>
+
+                <div class="slide slide-empat">
+                    <div class="slide-text">
+                        <p class="eyebrow">new collection</p>
+                        <h2>Koleksi Tas Rajut</h2>
+                        <p>Tas rajut cantik untuk menemani harimu, dibuat satu per satu.</p>
+                        <a class="btn" href="produk.html?kategori=tas">LIHAT KOLEKSI TAS ↗</a>
+                    </div>
+                    <div class="slide-photo">
+                        <img src="images/tas-kavera.jpg" alt="Tas Kavera">
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="slide-btn prev" id="prevBtn">❮</button>
+            <button class="slide-btn next" id="nextBtn">❯</button>
+            <div class="dots" id="dots"></div>
+        </section>
+
+        <!-- BENEFIT -->
+        <section class="benefits">
+            <div class="benefit">
+                <span>꩜</span>
+                <h3>Handmade with Love</h3>
+                <p>Merajut dengan cinta</p>
+            </div>
+
+            <div class="benefit">
+                <span>୨ৎ</span>
+                <h3>Custom Your Own</h3>
+                <p>Jadikan ide menjadi produk</p>
+            </div>
+
+            <div class="benefit">
+                <span>♡</span>
+                <h3>Learn & Create</h3>
+                <p>Kesempatan belajar merajut bersama</p>
+            </div>
+        </section>
+
+        <!-- KATEGORI PRODUK -->
+        <section class="section">
+            <div class="section-head">
+                <p class="eyebrow">SHOP BY CATEGORY</p>
+                <h2>Kategori Produk by Kavera Crochet</h2>
+                <p>Pilih kategori favoritmu dan temukan rajutan yang cocok untukmu.</p>
+            </div>
+
+            <div class="category-grid" id="categoryGrid"></div>
+        </section>
+
+        <!-- REKOMENDASI (diambil dari data produk) -->
+        <section class="section">
+            <div class="section-head">
+                <p class="eyebrow">REKOMENDASI UNTUK KAMU</p>
+                <h2>karya kecil, kesan yang berarti</h2>
+                <p>Temukan koleksi produk yang dibuat dengan sentuhan penuh cerita.</p>
+            </div>
+
+            <div class="product-grid" id="recommendGrid"></div>
+
+            <div style="text-align:center;margin-top:30px">
+                <a class="btn" href="produk.html">
+                    <b>LIHAT SEMUA PRODUK ↗</b>
+                </a>
+            </div>
+        </section>
+
+        <section class="section story-values">
+            <div class="split">
+                <div class="split-photo">
+                    <img src="images/proses-merajut.jpg" alt="Proses merajut">
+                </div>
+
+                <div class="split-copy">
+                    <p class="eyebrow">Proses Dibalik Layar</p>
+                    <h2>Dibuat perlahan, dengan sepenuh hati</h2>
+                    <p>Setiap benang Kavera Crochet dirangkai menjadi karya yang punya karakter. Kami percaya proses handmade menyimpan kehangatan yang tidak tergantikan.</p>
+                    <a class="btn" href="cerita.html"> <b>KENALI KAVERA CROCHET</b></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-band">
+            <div>
+                <h2>Punya ide yang ingin dirajut?</h2>
+                <p>Ceritakan keinginanmu, mari diskusikan custom order bersama kami</p>
+            </div>
+
+            <a class="btn" href="custom.html"> <b>BUAT PESANAN CUSTOM ↗</b></a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a class="logo" href="beranda.html">
+            <span class="logo-mark">K</span>
+            <span>
+                <strong>kavera crochet</strong>
+                <small>Keindahan dalam Setiap Helai Benang</small>
+            </span>
+        </a>
+
+        <p>Merajut cerita, menghadirkan kehangatan. © <span id="year"></span> Kavera Crochet.</p>
+        <a href="beranda.html">Kembali ke beranda ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
